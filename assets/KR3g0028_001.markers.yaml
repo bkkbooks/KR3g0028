@@ -63,7 +63,6 @@ markers:
   - {type: 'tls:seg', offset: 67, content: '', id: KR3g0028_CHANT_001-1a.15}
   - {type: punctuation, offset: 72, content: ，, id: KR3g0028_CHANT_001-bkkpn26}
   - {type: 'tls:seg', offset: 72, content: '', id: KR3g0028_CHANT_001-1a.16}
-  - {type: substitution, offset: 76, original: 櫃, replacement: 匱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4105}}
   - {type: punctuation, offset: 77, content: ，, id: KR3g0028_CHANT_001-bkkpn27}
   - {type: 'tls:seg', offset: 77, content: '', id: KR3g0028_CHANT_001-1a.17}
   - {type: variant, offset: 81, length: 133, content: 祭六戊日不占祭儀每歲取正月初七人日齋戒沐浴於水邊用淨席布地設酒果及脯三奠行禮用祝文祭之每月七日亦可維某年某月某甲子某郡某縣某鄉某官某致祭於四孟諸神四仲諸神四季諸神上啟祝文天地父母太上元君左日右月五星北斗二十人宿四時五行六甲陰陽明堂歲德天十二神地十二祗歲月日時直日功曹, WYG: 富豪若居大慕小則有危亡又}
@@ -82,7 +81,6 @@ markers:
   - {type: 'tls:seg', offset: 89, content: '', id: KR3g0028_CHANT_001-2a.3}
   - {type: punctuation, offset: 98, content: ，, id: KR3g0028_CHANT_001-bkkpn32}
   - {type: 'tls:seg', offset: 98, content: '', id: KR3g0028_CHANT_001-2a.4}
-  - {type: substitution, offset: 98, original: 齋, replacement: 齊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3904}}
   - {type: punctuation, offset: 102, content: ，, id: KR3g0028_CHANT_001-bkkpn33}
   - {type: 'tls:seg', offset: 102, content: '', id: KR3g0028_CHANT_001-2a.5}
   - {type: punctuation, offset: 110, content: ，, id: KR3g0028_CHANT_001-bkkpn34}
@@ -120,7 +118,6 @@ markers:
   - {type: punctuation, offset: 158, content: 、, id: KR3g0028_CHANT_001-bkkpn42}
   - {type: punctuation, offset: 162, content: ，, id: KR3g0028_CHANT_001-bkkpn43}
   - {type: 'tls:seg', offset: 162, content: '', id: KR3g0028_CHANT_001-3a.19}
-  - {type: substitution, offset: 163, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
   - {type: punctuation, offset: 164, content: 。, id: KR3g0028_CHANT_001-bkkpn44}
   - {type: xml-element, offset: 164, content: '', id: KR3g0028_CHANT_001-bkkxmlele10}
   - {type: xml-element, offset: 164, content: '', id: KR3g0028_CHANT_001-bkkxmlele11}
@@ -176,10 +173,8 @@ markers:
   - {type: variant, offset: 240, length: 11, content: 凶孔昭啟彼隱機眇予小子, krp: 訟者宜公道求直行人吉而未歸}
   - {type: punctuation, offset: 243, content: ，, id: KR3g0028_CHANT_001-bkkpn66}
   - {type: 'tls:seg', offset: 243, content: '', id: KR3g0028_CHANT_001-4a.12}
-  - {type: substitution, offset: 243, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
   - {type: punctuation, offset: 247, content: 。, id: KR3g0028_CHANT_001-bkkpn67}
   - {type: 'tls:seg', offset: 247, content: '', id: KR3g0028_CHANT_001-4a.13}
-  - {type: substitution, offset: 248, original: 予, replacement: 豫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4465}}
   - {type: punctuation, offset: 251, content: ，, id: KR3g0028_CHANT_001-bkkpn68}
   - {type: 'tls:seg', offset: 251, content: '', id: KR3g0028_CHANT_001-4a.14}
   - {type: variant, offset: 252, length: 6, content: 腆菲德動靜云, WYG: 可}
@@ -318,7 +313,6 @@ markers:
   - {type: page-break, offset: 374, content: '', id: KR3g0028_WYG_001-15b, image: WYG0808/WYG0808-0210b.png}
   - {type: page-break, offset: 374, content: '', id: KR3g0028_WYG_001-16a, image: WYG0808/WYG0808-0210c.png}
   - {type: variant, offset: 374, length: 1, content: 啟, krp: 三中二下将泰之象象曰昔未如意今得從志萬事獲理明白行事顔曰始遂其志宜以忠亮為本不宜以私為事行人還病者瘥又曰三才位正隂陽相睦君子之道於斯為泰遷官益壽市賈有利百事皆利何曰婚姻和合用兵大勝田蠺得利窮者得伸囚者免求凡事遂逺行至明白行事萬事皆得其理陳曰三陽在中人道已盛而上下復相應故曰云云劉曰昔未如意柔在内也陽盛外行時開泰也正直無私其道乃大也此課三才位正隂陽相睦君子之道方亨不宜隂私而宜為正大光明之事占者得之大吉詩曰兀兀塵埃久待時幽忩寂寞有誰知運逢帶劍人相顧利遂名成總有期第十一材達卦羣陽下盛乾天西北一上三中三下安吉之象象曰濟濟多士令徳輝光相見懽悦長樂無殃顔曰陽數彌重故曰多士出身以才當有貴人相助歲暮方得其力非止一時也病者瘥行人還百事吉士欲見王侯及求名譽彌善何曰求官得行人至田蠶有利嫁娶吉市賈利病者瘥訟不成此卦大吉陳曰三陽道盛可以有為而地道亦得盛陽充實所處皆安故曰云云劉曰濟濟多士以從上也相見懽喜徃有尚也此課一陽正位於上而中下皆三陽猶人君有剛明之徳而衆賢從之也庶人得之則為貴人良朋相助之象占求官見貴婚姻市賈皆吉用兵得賢人求事吉人助光詩曰貴人相暗助藏用得相宜莫訝花枝少須知結果遲第十二恣遊卦隂陽得位巽風東南一上三中四下行樂之象象曰乗龍駕驥遊於四方懽心適意行樂無疆顔曰從其心意東南西北而已凡事無所不成行人未至病者瘥易曰時乗六龍以御天又曰牝馬地類行地無疆何曰捕盗及失物皆得孕生男市賈有利求婚自合田蠶稱意困者無憂百事皆濟陳曰上中皆陽下有四隂隂陽相得况人道盛全足以御羣故曰云云劉曰乗龍駕驥下順承也遨遊四方莫我敢膺也此課一陽居於上而中下皆當三陽為龍四隂為驥各得其所以為我用宜其遨遊四方而行樂無疆矣占者得之大宜進取惟行人則未歸而在外亦得意也詩曰獨坐髙樓憶舊遊月明如晝水東流當年有約應無失從此相逢笑未休第十三憂患卦二陽隔隂離火正南一上四中一下孤立之象象曰上单下孤惟奸所圖心腹之疾不可卒除待至陽春乃得自如顔曰常懐恐懼男有憂喜得貴人救䕶終無咎也病者二三月方瘥又曰二陽隔於重隂不可救援猶奸臣竊政先及小人此憂患之象凡事小吉行者迍厄何曰治産不吉為賊所謀病者瘥遲囚未出用事遲滯此卦㣲㐫陳曰四隂在中人道虚弱之極上下微陽不能扶助故曰云云劉曰上單下孤隂盛於中也小人間阻志不通也守正待時可保終也此課上下皆一陽而四隂居中間之小人朋比正道不通之象占事皆有阻隔不利宜以正自守以免於禍此與第五課相似而此之憂者彼以少隂居中有比於陽之志故為和合自周之象此卦四隂朋比其勢衆盛除之甚難故待陽月我之助至以觧厄也詩曰成立未安身驚憂常在心幾回遭險阻何日遇知音第十四慎徳卦極隂反位艮山東北一上四中二下得冦之象象曰}
-  - {type: substitution, offset: 374, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
   - {type: variant, offset: 377, length: 2, content: 父母, WYG: 寛舒小人自如禁令不行盗瞰我廬顔曰羣隂方盛孤陽不生小人道長君子道消當失財物家長憂病至秋方瘥此卦大宜執正不宜求事行人未有期追捕不獲何曰病者未愈服藥無益官事成大求財利薄居家慎防盗賊此卦㐫陳曰四隂在中二隂在下一陽不能制此小人得志之時也故曰云云劉曰天地寛舒法令弛也盗瞰我廬蔽不能也君子之嗟小人之吉也此課羣隂一陽中位隂盛下本上應而為中所阻反為中比是我之室為盗所據也占者宜防盗賊居家治産市賈求官用兵出行事事皆㐫惟逃亡伏竄則吉詩曰羣凶彌六合日月蔽風塵循徳從今省猶難免禍迍第十五行令卦隂居中位離火正南一上四中三下破賊之象象曰君命士師討除奸㓙尋戈張㦸大有所從顔曰宜為人驅使亦宜驅使人若自專皆敗也病者有鬼宜祛除之行人未回急宜禳之吉占討賊捕亡必克又曰在内為奸在外為兇此卦征伐捕捉大勝市賈有利求官亦得田蠶婚姻並吉何曰王者除兇必有所驅官事得解百事無㓙也劉曰隂奸在中欲間正也君命討之兵力盛也尋戈張㦸以伐奸也此課一陽正位於上也三陽盛於下四隂居中雖欲間阻而二陽合徳隂慝已露故有君命士師討除奸兇之象占出征捕亡大勝病者療之即愈訟者理之則勝行人無恙間阻可通凡事皆吉也詩曰射鹿一時興須憑衆力成蟠桃今已熟舉目始亨榮又曰鹿走衆相馳功名在此時奸雄今已矣四海洽雍熈第十六將損卦隂極克陽艮山東北一上四中四下戰敗之象象曰豺虎咆哮淋淫雨水戰鬬不勝弱兵鈍士為冦所凌多有亡死顔曰尅彼益此皆非其理凡事甚難行人當還中路恐怖不宜討賊又曰隂氣愈壯君道日㣲豺虎外冦四靣交通敵難尅也何曰方伯防邉必被賊盗縱有髙陸横遭洪水病者困重囚者堅固争訟用師市賈求官田蠶百事不利此損兵之卦也陳曰隂類大興禽獸盗賊交為民害一陽不能制必見傾敗故曰云云劉曰豺咆水淫陽道孤也大奸協比危不可扶也此課一陽栖於積隂之上故有豺虎咆哮雨水淋淫之象也占事無所不㓙用兵最忌惟大旱求雨得所用也詩曰射雉終難獲懐珍未得才經求并進望足歩動危災又曰勢微防敵冦失道致災危人事皆如此天時未順期第十七神䕶卦隂居陽位兌金正西二上一中一下神假之象象曰}
   - {type: page-break, offset: 377, content: '', id: KR3g0028_WYG_001-16b, image: WYG0808/WYG0808-0210d.png}
   - {type: page-break, offset: 377, content: '', id: KR3g0028_WYG_001-17a, image: WYG0808/WYG0808-0211a.png}
@@ -589,4 +583,4 @@ markers:
   - {type: punctuation, offset: 557, content: 。, id: KR3g0028_CHANT_001-bkkpn143}
   - {type: xml-element, offset: 557, content: '', id: KR3g0028_CHANT_001-bkkxmlele22}
   back: []
-hash: sha256:4f1f1babf04087eeca083b9351bb9d4e4af62fb1ac292abb882670ea51978503
+hash: sha256:3cd7d93e16bad17d388abea4788ff5e2afe2caa9ec7ca9116c613b51ab922d06
